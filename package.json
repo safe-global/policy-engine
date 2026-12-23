@@ -23,7 +23,7 @@
     "verify": "hardhat etherscan-verify --force-license --license LGPL-3.0 --network"
   },
   "dependencies": {
-    "hardhat-deploy": "^1.0.2"
+    "hardhat-deploy": "^2.7.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.20.0",
